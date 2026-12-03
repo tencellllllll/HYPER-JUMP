@@ -1,0 +1,9 @@
+{
+  "name": "hyper-jump-gates",
+  "displayName": "Hyper Jump Gates",
+  "author": "you",
+  "description": "Replaces the planet map with Hyper Jump Gates: an unstable Prototype Gate plus Tiers 1-3 (this planet / any planet / blind deep-space jumps). Gates burn Aetherium Isotope from the Mixer, Synthesizer and Collider and can carry cargo. Adds the Capacitor, Isotope Tank, Scrubber, Rift Wraith enemies that hunt active gates, and the planet Gatefall. Isotope radiates: it hurts players near basic and pulse conduits and slowly dissolves them. v5: Plasma Spinner, Aether Charger, Aether Crystals and the huge Aether Lance.",
+  "version": "5.0",
+  "minGameVersion": 146,
+  "hidden": false
+}
