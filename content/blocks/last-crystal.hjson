@@ -1,0 +1,47 @@
+type: ItemTurret
+name: The Last Crystal
+health: 4600
+size: 4
+reload: 135
+range: 520
+rotateSpeed: 2.2
+inaccuracy: 1
+shootCone: 3
+recoil: 5
+maxAmmo: 80
+ammoPerShot: 1
+consumes: {
+  power: 18
+}
+requirements: [
+  surge-alloy/900
+  phase-fabric/700
+  plastanium/650
+  silicon/1100
+]
+category: turret
+research: aether-lance
+ammoTypes: {
+  electrified-aether-crystal: {
+    type: BasicBulletType
+    damage: 245
+    speed: 7
+    lifetime: 74
+    width: 19
+    height: 36
+    pierce: true
+    pierceCap: 4
+    splashDamage: 95
+    splashDamageRadius: 42
+    hitEffect: massiveExplosion
+    shootEffect: shootBig
+    smokeEffect: shootBigSmoke
+    trailEffect: missileTrail
+    trailInterval: 3
+    trailParam: 5
+    lightning: 4
+    lightningDamage: 90
+    lightningLength: 14
+    lightningColor: 78dce8
+  }
+}
